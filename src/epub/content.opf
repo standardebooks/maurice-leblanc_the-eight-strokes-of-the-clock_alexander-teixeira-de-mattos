@@ -32,12 +32,12 @@
 		<meta property="file-as" refines="#title">Eight Strokes of the Clock, The</meta>
 		<meta property="dcterms:alternative" refines="#title">8 Strokes of the Clock</meta>
 		<dc:subject id="subject-1">Burglars--Fiction</dc:subject>
-		<dc:subject id="subject-2">Lupin, Arsène (Fictitious character)--Fiction</dc:subject>
-		<dc:subject id="subject-3">Adventure stories, French--Translations into English</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2009117895</meta>
+		<dc:subject id="subject-2">Lupin, Arsène (Fictitious character)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2010100204</meta>
+		<dc:subject id="subject-3">Adventure stories, French--Translations into English</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
